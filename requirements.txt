@@ -1,0 +1,16 @@
+# Web Framework
+Flask
+
+# Core Machine Learning Libraries
+torch
+torchaudio
+transformers
+accelerate
+
+# Data Handling and Scientific Computing
+numpy
+scipy
+
+# Often required by transformers tokenizers
+sentencepiece
+protobuf

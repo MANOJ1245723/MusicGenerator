@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Music Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Music Generator</h1>
+        <p>Describe the music you want to create. Be descriptive!</p>
+        <p class="example">Example: "A chill lofi hip hop beat with a soft piano melody"</p>
+
+        <div class="form-group">
+            <textarea id="prompt-input" rows="3" placeholder="Enter your music description..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="duration-slider">Duration (seconds): <span id="duration-value">5</span>s</label>
+            <input type="range" id="duration-slider" min="1" max="15" value="5">
+        </div>
+
+        <button id="generate-btn">Generate Music</button>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="result-container" class="hidden">
+            <h2>Your Music:</h2>
+            <audio id="audio-player" controls></audio>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

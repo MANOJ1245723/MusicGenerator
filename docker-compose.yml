@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  musicgen-web:
+    build: .
+    ports:
+      - "5001:5001"
+    volumes:
+      # This links the 'audio' folder on your Mac to the one in the container.
+      # This way, generated files are saved directly to your machine.
+      - ./app/static/audio:/app/static/audio
+    # This section is for more advanced Docker usage if needed, e.g., for GPUs
+    # On M3 Mac, Docker Desktop handles Metal integration automatically, so
+    # no extra configuration is usually needed.
